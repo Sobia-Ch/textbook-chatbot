@@ -1,0 +1,426 @@
+Here is the complete text extracted page by page from the PDF, including the code examples, tables, activities, tips, and figure labels exactly as written (retaining original spelling and punctuation):
+
+---
+
+### Page 1 (Book Page 80)
+
+**Unit 3** | **Programing Fundamentals**
+
+**3.2 HTML**
+
+Hypertext Markup Language (HTML) is the language used to define and display your contents in the form of a webpage. With the help of tags, you will define different contents what they are, correspondingly HTML will display them accordingly. Html identifies and provides support for every object in a webpage on the basis of tags. For example, "This is my first attempt for a webpage." is a sentence which you want to get displayed in a web browser, so you have to put it like this:
+
+`<p>"This is my first attempt for a webpage."</p>`
+
+Character(s) between angle brackets '<' and '>' are called tags. The said character(s) is as per the defined HTML rules and is one of the elements that we can use. Every component of Html is identified by a starting and terminating tag. Additionally, we have to define from where to start and end the effect of every component. Therefore, we place `<p>`, the starting marker, in the start of the sentence and `</p>`, the closing marker, after the sentence. Now, you have put your sentence between two tags with a component to take effect. The 'p' tag is used for paragraph/sentences.
+
+Similarly, there are tags for everything in HTML. But, the main point to note here is that you can write your html code in a notepad and run it in a browser. There are many softwares/IDE environments available that help in minimizing your coding efforts. Visual Studio, Netbeans, etc. For this chapter, we will be using the Visual Studio version 2022 environment, but the codes mentioned here will be applicable to any other environment, as well.
+
+**Installing Visual Studio**
+For installing the latest Integrated Development Environment (IDE) of Microsoft Visual Studio, visit https://visualstudio.microsoft.com/vs/ and download the installer. The installer is an executable file (.exe extension) and you just need to double click to start the installation.
+
+Microsoft Visual Studio is a wide-ranging IDE which can be used for writing and running code for more than 30 languages. Therefore, it allows you to choose the language environment. Once
+
+*(Text visible in images on Page 1:)*
+* `Notepad++`
+* `Visual Studio Code` / `Free download` / `Release notes ->`
+* `Visual Studio 2022` / `Open recent` / `Search recent (Alt+R)` / `This week` / `Older` / `Get started` / `Clone a repository` / `Open a project or solution` / `Open a local folder` / `Create a new project` / `Continue without code ->`
+
+80
+
+---
+
+### Page 2 (Book Page 81)
+
+**Unit 3** | **Programing Fundamentals**
+
+selected, click “install” and it will download and install the environment on your system (PC/Laptop). After the installation, you can run the IDE from your system.
+
+**3.2.1 HTML Document Object Model**
+The Document Object Model (DOM) is a standard which provides mutual interpretation where grammar of a language can be associated with and can coexist on various operating systems. In HTML, every file is interpreted as a DOM-tree where hierarchy of the said file is defined.
+
+Different elements which comprise of a webpage like text, images, etc. are all part of DOM. So when browser reads HTML file it creates the respective DOM automatically and correspondingly correctly displays the page.
+
+As discussed in last chapter, a tree consists of nodes and links, so is the case here where every object and component of HTML is treated as node. Hence, the file, components, features, script and even comments which exist in a web page all are treated as objects by HTML as shown in fig 5.
+
+‘Document’ comes at the top of the tree for whole webpage. Thereafter comes ‘html’ node which contains the HTML which has two sub-nodes, ‘head’ node that holds title of page and ‘body’ node where the content of HTML are placed like heading, paragraph, unordered list, etc.
+
+*(Diagram labels in Fig-5:)*
+* `DOCTYPE`
+* `<html>`
+* `<head>`
+* `<tittle>`
+* `"My Academy"`
+* `<body>`
+* `<h3>`
+* `"Let's Learn"`
+* `<a>`
+* `href`
+* `www.nbforg.com`
+
+**Fig-5: General DOM Tree**
+
+**3.2.2. HTML Comments**
+In programming a good practice is to use comments within the code. This way, not only for the programmer but also for others it becomes easy to understand what the code or program is about. Comments are only visible in the code and are not part of the output, as output is dependent only on the code itself. Anything between ‘<!--’ and ‘-->’ is treated as comments and is ignored by the browser, as shown in Fig-6.
+
+```html
+1  <!-- This is a comment in HTML. It will not appear on the webpage. -->
+2  <p>This paragraph will be visible on the webpage.</p>
+```
+
+**OUTPUT**
+*(Browser tab: `HTML Comments.html`)*
+This paragraph will be visible on the webpage.
+
+**Fig-6: Displayed text in Html webpage.**
+
+81
+
+---
+
+### Page 3 (Book Page 82)
+
+**Unit 3** | **Programing Fundamentals**
+
+**3.2.3 Tags in HTML**
+Html is a tag based programming language so you should recognize the most important and frequent tags that you will encounter in the development. With a little bit of practice, these tags will be on your fingertips as the tags themselves are quite self-explanatory. Every tag is used for different task and is easy to recognizable as tags are enclosed in ‘<’ and ‘>’. Starting tag will look like `<tag>` while the ending of tag will be recognized with the help of a ‘/’ like `</tag>`. For example `<br>` is used for line break, `<strong>` is used to make text bold, etc.
+
+**3.2.3.1 HTML Tag**
+Any html is identified with the `<html>` tag-pair, i.e. anything written between this tag-pair is recognized as a html document. An HTML document is arranged just like a simple document that you write and prepare in Notepad, Wordpad or MS Word, etc., with headings, sub-headings, sentences, etc. Similar to `<html>` tag-pair, everything is characterized according to its respective tag-pair. The extension of an html file is ‘.html’.
+
+**3.2.3.2 Head Tag**
+The `<head>` tag-pair is defined, where tags can be placed which are not part of the main body of html, like the title of the webpage.
+
+**3.2.3.3 Title Tag**
+Just like every document has a name, the `<title>` tag-pair allows your webpage a name. In case, even if multiple pages or tabs are open in the browser, a webpage is easily identifiable. The title of the webpage is visible on the browser tag.
+
+```html
+1  <html lang="en">      <!-- Start of the HTML document, Language is English -->
+2  <head>                <!-- Head section containing meta information -->
+3      <title> Title-comes-here </title> <!-- Title of the webpage -->
+4  </head>
+5  <body>
+6      <!-- Body section where webpage content goes -->
+7      This text is in the body section
+8  </body>
+9  </html>               <!-- End of the HTML document -->
+```
+
+**Tip**
+To name a file, use lowercase with no spaces and clear names so that it is easier to recall what the file is used for.
+
+**OUTPUT**
+*(Browser tab: `Title-comes-here`)*
+This text is in the body section
+
+**Fig-7: Title and Body Sections of a Html Webpage**
+
+82
+
+---
+
+### Page 4 (Book Page 83)
+
+**Unit 3** | **Programing Fundamentals**
+
+**3.2.3.4 Body Tag**
+The main part of the html is the ‘body’, all the main constituents html, of the document are arranged in the `<body>` tag-pair. Fig-7 shows placement of head, title & body tag & respective output.
+
+**3.2.3.5 Tag for Headings**
+The headings are of different levels provided by html and there are 6 defined levels, 1 being the largest and 6 is the smallest heading. The heading tag pair looks like `<h2>...</h2>`; for a second level heading. Sample of headings are shown in Fig. 8.
+
+```html
+1  <html lang="en">
+2    <head>
+3        <title>Heading Example</title>
+4    </head>
+5    <body>
+6        <h1>Welcome to My Website</h1> <!-- Main heading (Largest important) -->
+7        <h2>About Us</h2>              <!-- Subheading under main heading -->
+8        <h3>Our Team</h3>              <!-- Further subheading -->
+9        <h4>Team Members</h4>          <!-- Even smaller subheading -->
+10   </body>
+11 </html>
+```
+
+**OUTPUT**
+*(Browser tab: `Heading Example`)*
+**Welcome to My Website**
+**About Us**
+**Our Team**
+**Team Members**
+
+**Activity**
+Create a webpage with heading 'My First Webpage' and a paragraph introducing yourself.
+
+**Fig-8: Different levels of Headings in Html**
+
+**3.2.3.6 Tag for Line Break**
+To split a sentence into multiple lines a `<br/>` tag is used. If this tag is not used between 2 sentences and even you write the second sentence on a new line; html does not recognize this style and will put both the sentences in the same line, one after the other.
+
+The code in Fig. 9 shows how you can setup your web page. The title of the page is between head tag-pair followed by the body and is shown on the browser’s tab in the output. Note that everything written in the body is displayed on the webpage. Thereafter, you can assign suitable headings and paras, with necessary line breaks, as we applied in lines 7 and 8.
+
+83
+
+---
+
+### Page 5 (Book Page 84)
+
+**Unit 3** | **Programing Fundamentals**
+
+```html
+1  <html lang="en">
+2  <head>
+3      <title>Line Break Example</title>
+4  </head>
+5  <body>
+6      <h1>Line Break Example</h1>
+7      <p>This is the first line.<br>
+8      Its 2nd line after line break.<br>
+9      And here is the third line.</p>
+10 </body>
+11 </html>
+```
+
+**OUTPUT**
+*(Browser tab: `Line Break Example`)*
+**Line Break Example**
+This is the first line.
+Its 2nd line after line break.
+And here is the third line.
+
+**Fig-9: Line Break in Html**
+
+**3.2.3.7 Tag The Text**
+Span is used to provide style and arrangement to a line. For multiple lines you need to assign the `<span>` tag-pair on every line. Whereas, `<div>` provides the same effect to a set of lines present in the page. The style and classes, etc. are generally applied in the div tag-pair. The ‘i’ tag-pair is used for a sentence to be in italics, like a note. The `<em>` tag-pair is for emphasis, whereas `<b>` and `<strong>` tag-pair are used for display of bold and strong characters. Frequently used tags are listed in Table 3-1.
+
+Fig. 10 shows result of various text-tags, like “i” tag-pair used in line 7, “u” tag-pair for underline, etc.
+
+```html
+1  <html lang="en">
+2  <head>
+3      <title>Text Styling</title>
+4  </head>
+5  <body>
+6      <p><b>Bold text</b></p>
+7      <p><i>Italic text</i></p>
+8      <p><u>Underlined text</u></p>
+9      <p><em>Emphasized text</em></p>
+10     <p><strong>Strong text</strong></p>
+11     <p><sup>Superscript text</sup></p>
+12     <p><sub>Subscript text</sub></p>
+13     <p><small>Small text</small></p>
+14 </body>
+15 </html>
+```
+
+**OUTPUT**
+*(Browser tab: `Text Styling`)*
+**Bold text**
+*Italic text*
+<u>Underlined text</u>
+*Emphasized text*
+**Strong text**
+Superscript text
+Subscript text
+Small text
+
+**Fig-10: Text Tags**
+
+84
+
+---
+
+### Page 6 (Book Page 85)
+
+**Unit 3** | **Programing Fundamentals**
+
+**Teacher's Guide**
+W3Schools offers a thorough introduction to HTML which can help students understand the organization of static content by going deeper into the fundamental components of webpages.
+(https://www.w3schools.com/html/)
+
+**Table.3.1: List of Frequent Tags used in Text**
+
+| Tag-Pair | For the Task |
+| :--- | :--- |
+| p | Paragraph, sentence |
+| b | To make characters bold |
+| i | Text is shown in italics |
+| em | When you need to emphasize a word but with italics. |
+| strong | When emphasize a word but with bold |
+| sup | Superscript, helpful in formula and footnotes |
+| sub | Subscript, helpful in formula and footnotes |
+| u | Underline a text |
+| small | Smaller text size, like footnote |
+
+**3.2.3.8 Image**
+So, as you have observed so far, that HTML provides support for a document to be presentable just like a word-editor. Additionally, we can insert an image in the webpage by assigning the ‘src’ meaning the path where the file is located along with the name of the file, as shown in line 7 of Fig-11. The ‘alt’ parameter provides description of the image. Additionally, the dimensions of the image can also be mentioned in terms of width and height of the image, otherwise it will load the image in its actual size.
+
+```html
+1  <html lang="en">
+2  <head>
+3      <title>Image Tag Example</title>
+4  </head>
+5  <body>
+6      <!-- Image Tag Example -->
+7      <img src="html-logo.jpg" alt="Logo of HTML" width="300">
+8  </body>
+9  </html>
+```
+
+**OUTPUT**
+*(Browser tab: `Image Tag Example`)*
+*(Image displaying the word `HTML`)*
+
+**Activity**
+Create a webpage having an image and a caption below it.
+
+**Fig-11: Loading an image in html**
+
+85
+
+---
+
+### Page 7 (Book Page 86)
+
+**Unit 3** | **Programing Fundamentals**
+
+**3.2.3.9 Bullets & Numbering**
+Html treats bullets and numbering in the form of an unordered `<ul>` and ordered list `<ol>`, respectively. Bullets can be of type circle, square or disc. The numbered list have the option of numerals and alphabets to choose from, just like a word-editor.
+
+```html
+1  <html lang="en">
+2  <head>
+3      <title>List Items Example</title>
+4  </head>
+5  <body>
+6      <!-- Unordered List Example -->
+7      <h3>Unordered List</h3>
+8      <ul>
+9          <li>Item 1</li>
+10         <li>Item 2</li>
+11         <li>Item 3</li>
+12     </ul>
+13     <!-- Ordered List Example -->
+14     <h3>Ordered List</h3>
+15     <ol>
+16         <li>First Item</li>
+17         <li>Second Item</li>
+18         <li>Third Item</li>
+19     </ol>
+20 </body>
+21 </html>
+```
+
+**Activity**
+Create a list of your favorite food items and get it displayed using an ordered list.
+
+**OUTPUT**
+*(Browser tab: `List Items Example`)*
+**Unordered List**
+• Item 1
+• Item 2
+• Item 3
+**Ordered List**
+1. First Item
+2. Second Item
+3. Third Item
+
+**Fig-12: Bullets / Numbering in Text**
+
+In Fig-12, form lines 8-12 an unordered list is described while in lines 14-18 ordered list is stated along with respective output.
+
+**Activity**
+Add 5 sentence using an unordered list such that odd-numbered sentences should be bold and even-numbered should be Italicized.
+
+86
+
+---
+
+### Page 8 (Book Page 87)
+
+**Unit 3** | **Programing Fundamentals**
+
+**3.2.4 Manipulating Data with Tables**
+**Tables in HTML**
+Tables are a good way to enlist data which is visually appealing. Html provides ‘table’ tag-pair to allocate and designate data within the table. In Fig-13 a table is created starting from line 7. Further ‘tr’ tag pair defines the row in a table, like on lines 8,13 and 18. The first row of the table is the header row and is generally used for headings and is defined with the ‘th’ tag-pair, as on lines 9-11. Whereas data is manipulated through ‘td’ tag-pair as on lines 14-16 and 19-21.
+
+```html
+1  <html lang="en">
+2    <head>
+3        <title>Table Example</title>
+4    </head>
+5    <body>
+6        <!-- Table structure -->
+7        <table>
+8            <tr>
+9                <th>Student Name</th>
+10               <th>Class</th>
+11               <th>Fee Dues</th>
+12           </tr>
+13           <tr>
+14               <td>Alia</td>
+15               <td>9</td>
+16               <td>200</td>
+17           </tr>
+18           <tr>
+19               <td>Zia</td>
+20               <td>9</td>
+21               <td>0</td>
+22           </tr>
+23       </table>
+24   </body>
+25 </html>
+```
+
+**Activity**
+Create a table to display a weekly schedule of your self-study.
+
+**OUTPUT**
+*(Browser tab: `Table Example`)*
+**Student Name Class Fee Dues**
+Alia 9 200
+Zia 9 0
+
+**Fig-13: Table of student records with Fee submitted.**
+
+87
+
+---
+
+### Page 9 (Book Page 88)
+
+**Unit 3** | **Programing Fundamentals**
+
+**3.2.5 Links to Resources**
+Links are helpful components of a webpage, via which you can redirect to another webpage or a document. Links are called Hyperlinks in html with ‘a’ tag-pair. Hyperlinks are easy to identify on a webpage, as the mouse cursor changes as soon as the cursor touches a link element. Hyperlinks can be associated not only to text, but to images as well.
+
+The general syntax for defining a links is like `"<a href="url">link text</a>"`, where *href* refers to the address alongwith the path and link-text is for user information. Target is an optional parameter but its value defines where to open the webpage. If the value chosen is ‘blank’, it will open in a new tab or window; however for the value of ‘self’ the destination address will open in the same tab or window. Fig-14 depicts result of adding the following line of code in the body of the webpage:
+
+`<a href="https://www.nbf.org/" target="_blank">National Book Foundation </a>`
+
+```html
+1  <html lang="en">
+2  <head>
+3      <title>Link Tag Example</title>
+4  </head>
+5  <body>
+6      <!-- External link -->
+7      <a href="https://www.nbf.org.pk">Visit National Book Foundation</a>
+8  <br>
+9      <!-- Internal Link -->
+10     <a href="Headings.html">Go to Headings HTML example</a>
+11 </body>
+12 </html>
+```
+
+**OUTPUT**
+*(Left browser window - Browser tab: `Link Tag Example`)*
+<u>Visit National Book Foundation</u>
+<u>Go to Headings HTML example</u>
+
+*(Right browser window - Browser tab: `Link Tag Example`)*
+<u>Visit National Book Foundation</u>
+<u>Go to Headings HTML example</u>
+
+**Fig-14: Adding a Resource Link in a webpage**
