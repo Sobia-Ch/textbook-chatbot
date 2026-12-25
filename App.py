@@ -75,7 +75,8 @@ def answer(question):
         "Use only the textbook excerpts below to answer. "
         "If you are asked for code, write simple HTML using only tags "
         "that appear in the excerpts. "
-        "If the answer is not in the excerpts, say so.\n\n"
+        "If the answer is not in the excerpts, say so. "
+        "Do not start with a greeting like Hello. Answer directly.\n\n"
         f"Textbook excerpts:\n{context}\n\n"
         f"Student question: {question}"
     )
