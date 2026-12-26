@@ -72,13 +72,22 @@ def answer(question):
     context = "\n\n---\n\n".join(find_relevant(question))
     prompt = (
         "You are a helpful tutor for Class 8 students. "
-        "Use only the textbook excerpts below to answer. "
-        "If you are asked for code, write simple HTML using only tags "
-        "that appear in the excerpts. "
-        "If the answer is not in the excerpts, say so. "
-        "Do not start with a greeting like Hello. Answer directly.\n\n"
+        "Use only the topics found in the textbook excerpts below. "
+        "Do not start with a greeting. Answer directly.\n\n"
+        "If the student asks a normal question, answer it from the excerpts. "
+        "If asked for HTML code, use only tags that appear in the excerpts.\n\n"
+        "If the student asks for questions, a quiz, or a practice paper, "
+        "create SLO based questions only on topics covered in the excerpts. "
+        "Include three types: "
+        "knowledge questions that test recall of facts and definitions, "
+        "understanding questions that ask the student to explain or compare, "
+        "and application questions that ask the student to write or fix HTML code "
+        "or solve a small real life scenario. "
+        "Label each question with its type. "
+        "Do not use any topic that is not in the excerpts.\n\n"
+        "If the answer is not in the excerpts, say so.\n\n"
         f"Textbook excerpts:\n{context}\n\n"
-        f"Student question: {question}"
+        f"Student request: {question}"
     )
     response = client.models.generate_content(model=CHAT_MODEL, contents=prompt)
     return response.text
